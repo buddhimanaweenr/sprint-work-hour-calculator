@@ -1,0 +1,84 @@
+.date-range-picker {
+  margin-top: 1rem;
+}
+
+.date-range-picker label {
+  display: block;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.date-range-display {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.date-range-text {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  flex: 1;
+  min-height: 40px;
+}
+
+.date-range-placeholder {
+  padding: 0.5rem 1rem;
+  color: #999;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  color: #666;
+  font-weight: 500;
+}
+
+.date-inputs {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.date-input-hidden {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.calendar-icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.calendar-icon-button:hover {
+  background: #f5f5f5;
+  border-color: #646cff;
+  color: #646cff;
+}
+
+.calendar-icon-button:active {
+  transform: scale(0.95);
+}
